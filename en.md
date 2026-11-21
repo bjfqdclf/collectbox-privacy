@@ -1,8 +1,8 @@
-# CollectBox Privacy Policy
+# FanBox Privacy Policy
 
 **Effective date: November 19, 2026**
 
-CollectBox ("the app") is developed and maintained by independent developer Anhua Lei. This policy explains how the app handles your information. **In short: the app collects no personal data.**
+FanBox ("the app") is developed and maintained by independent developer Anhua Lei. This policy explains how the app handles your information. **In short: the app collects no personal data.**
 
 ## 1. Data we do not collect
 

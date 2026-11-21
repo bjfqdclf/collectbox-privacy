@@ -1,6 +1,6 @@
-# CollectBox Support
+# FanBox Support
 
-CollectBox is a personal collection manager for anime figures, scale models, and designer toys, with preorder tracking (deposit / final payment / expected arrival) and iCloud sync.
+FanBox is a personal collection manager for anime figures, scale models, and designer toys, with preorder tracking (deposit / final payment / expected arrival) and iCloud sync.
 
 ## Contact support
 
