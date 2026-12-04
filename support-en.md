@@ -4,7 +4,7 @@ FanBox is a personal collection manager for anime figures, scale models, and des
 
 ## Contact support
 
-- Email: **l384652723@icloud.com**
+- Email: **bjfqdclf@icloud.com**
 - Please include: app version, iOS/iPadOS version, device model, and steps or screenshots to reproduce the issue.
 
 ## FAQ
