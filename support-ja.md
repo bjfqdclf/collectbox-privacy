@@ -30,3 +30,7 @@ iOS/iPadOS 18.0 以降の iPhone と iPad。iPad ではアダプティブカー�
 ## アップデート
 
 アプリのアップデートは App Store で配信；ストアページの「新機能」欄を参照。
+
+---
+
+**ICP 届出**：沪ICP备2026067993号　·　**App 届出番号**：沪ICP备2026067993号-1A　·　[MIIT 届出システム](https://beian.miit.gov.cn/)

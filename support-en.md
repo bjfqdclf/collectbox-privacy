@@ -30,3 +30,7 @@ Records and photos live only on your device and in your own private iCloud space
 ## Updates
 
 App updates ship through the App Store; see the "What's New" section on the app's store page.
+
+---
+
+**ICP filing**：沪ICP备2026067993号 · **App filing no.**：沪ICP备2026067993号-1A · [MIIT filing system](https://beian.miit.gov.cn/)

@@ -71,3 +71,7 @@ CloudKit 私有数据库中的数据**只有你本人**（通过你的 Apple 账
 ## 九、联系我们
 
 对本政策或隐私实践有任何疑问，请联系：bjfqdclf@icloud.com
+
+---
+
+**ICP 备案**：沪ICP备2026067993号　·　**App 备案号**：沪ICP备2026067993号-1A　·　[工信部备案管理系统](https://beian.miit.gov.cn/)

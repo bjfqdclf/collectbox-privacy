@@ -27,3 +27,7 @@ iOS / iPadOS 18.0 及以上的 iPhone 与 iPad。
 ## 版本更新
 
 应用更新通过 App Store 发布；更新说明见 App Store 页面的"新版本"栏。
+
+---
+
+**ICP 备案**：沪ICP备2026067993号　·　**App 备案号**：沪ICP备2026067993号-1A　·　[工信部备案管理系统](https://beian.miit.gov.cn/)

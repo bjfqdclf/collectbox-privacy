@@ -71,3 +71,7 @@ If this policy changes, we will note it via app update notes or by updating the 
 ## 9. Contact
 
 Questions about this policy or our privacy practices: bjfqdclf@icloud.com
+
+---
+
+**ICP filing**：沪ICP备2026067993号 · **App filing no.**：沪ICP备2026067993号-1A · [MIIT filing system](https://beian.miit.gov.cn/)
